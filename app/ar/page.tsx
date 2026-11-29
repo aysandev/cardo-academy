@@ -714,7 +714,7 @@ export default function ArabicPage() {
 
             const response =
                 await fetch(
-                    "/api/requests",
+                    "/api/requests.php",
                     {
                         method:
                             "POST",

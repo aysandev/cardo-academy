@@ -15,7 +15,7 @@ export default function LicensesPage() {
             className="
         min-h-screen
         overflow-x-hidden
-        bg-[#F5F9FC]
+        bg-[#E0F2FE]
         text-[#06192E]
       "
         >

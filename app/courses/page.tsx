@@ -298,6 +298,7 @@ function CourseCard({
                 delay: Math.min(index * 0.025, 0.18),
             }}
             className={`
+                cardo-catalog-card
                 group
                 relative
                 flex
@@ -803,7 +804,7 @@ function Catalog({
 
             const response =
                 await fetch(
-                    "/api/requests",
+                    "/api/requests.php",
                     {
                         method: "POST",
 
@@ -932,7 +933,7 @@ function Catalog({
                     z-[80]
                     border-y
                     border-white/[0.05]
-                    bg-[#06192E]/94
+                    bg-[#E0F2FE]/94
                     backdrop-blur-2xl
                     sm:top-[84px]
                     lg:top-[94px]
@@ -1716,7 +1717,7 @@ function OrganizationPage() {
         try {
             const data = new FormData(event.currentTarget);
 
-            const response = await fetch("/api/requests", {
+            const response = await fetch("/api/requests.php", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
@@ -2053,6 +2054,7 @@ function OrganizationPage() {
                                         rounded-[24px]
                                         border
                                         border-white/[0.08]
+                                        cardo-org-card
                                         bg-white/[0.032]
                                         transition
                                         duration-300
@@ -2129,7 +2131,7 @@ function OrganizationPage() {
                                     </button>
                                     {/* COURSE INFO */}
 
-                                    <div className="p-4 sm:p-5">
+                                    <div className="cardo-org-card-info p-4 sm:p-5">
 
                                         {/* ==============================
     TOP INFO
@@ -3378,11 +3380,12 @@ function CoursesContent() {
         <main
             dir="rtl"
             className="
+        cardo-courses-page
         relative
         min-h-screen
         overflow-x-hidden
-        bg-[#06192E]
-        text-white
+        bg-[#E0F2FE]
+        text-[#17324A]
       "
         >
             <div
@@ -3391,9 +3394,9 @@ function CoursesContent() {
           inset-0
           -z-20
           bg-gradient-to-b
-          from-[#06192E]
-          via-[#0A2035]
-          to-[#0D2942]
+          from-[#E0F2FE]
+          via-[#DDF2FF]
+          to-[#F0F9FF]
         "
             />
 
@@ -3430,7 +3433,7 @@ export default function CoursesPage() {
                 <main
                     className="
             min-h-screen
-            bg-[#06192E]
+            bg-[#E0F2FE]
           "
                 />
             }

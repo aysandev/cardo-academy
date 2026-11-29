@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Courses from "@/components/Courses";
@@ -12,54 +13,12 @@ export default function Home() {
         relative
         min-h-screen
         overflow-hidden
-        bg-[#0B2239]
-        text-white
+        bg-[#E0F2FE]
+        text-[#14263b]
       "
     >
-      {/* GLOBAL BACKGROUND */}
-      <div
-        className="
-          fixed
-          inset-0
-          -z-20
-          bg-gradient-to-b
-          from-[#0B2239]
-          via-[#14314A]
-          to-[#1D3E59]
-        "
-      />
-
-      {/* AMBIENT LIGHTS */}
-      <div
-        className="
-          pointer-events-none
-          fixed
-          right-[-180px]
-          top-[80px]
-          -z-10
-          h-[520px]
-          w-[520px]
-          rounded-full
-          bg-cyan-300/[0.10]
-          blur-[180px]
-        "
-      />
-
-      <div
-        className="
-          pointer-events-none
-          fixed
-          bottom-[-100px]
-          left-[-180px]
-          -z-10
-          h-[620px]
-          w-[620px]
-          rounded-full
-          bg-orange-300/[0.09]
-          blur-[200px]
-        "
-      />
-
+      {/* Calm light canvas: the existing course and instructor sections stay intact. */}
+      <div className="pointer-events-none fixed inset-0 -z-20 bg-gradient-to-b from-[#E0F2FE] via-[#DDF2FF] to-[#E0F2FE]" />
       <Navbar />
 
       <div className="relative">
@@ -71,19 +30,30 @@ export default function Home() {
             h-6
             bg-gradient-to-b
             from-transparent
-            via-[#14314A]/40
-            to-[#14314A]
+            via-[#D7ECFC]/60
+            to-[#E0F2FE]
 
             sm:h-8
             lg:h-10
           "
         />
 
+        <section className="cardo-faraji-teaser" aria-labelledby="faraji-teaser-title">
+          <div className="cardo-faraji-teaser-inner">
+            <div>
+              <span className="cardo-faraji-kicker">دوره‌های تخصصی آتش‌نشانی</span>
+              <h2 id="faraji-teaser-title">مسیر آموزشی مهندس حمیدرضا فرجی</h2>
+              <p>۱۴ دوره مهارتی با پوسترهای اختصاصی؛ مشاهده سرفصل‌ها، قیمت اعلام‌شده و ثبت درخواست شرکت در یک صفحه.</p>
+            </div>
+            <Link href="/faraji" className="cardo-faraji-teaser-link">مشاهده دوره‌های مهندس فرجی <span aria-hidden="true">←</span></Link>
+          </div>
+        </section>
+
         <section
           className="
             relative
             overflow-hidden
-            bg-[#14314A]
+            bg-[#E0F2FE]
           "
         >
           <Courses />
