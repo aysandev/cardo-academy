@@ -48,7 +48,7 @@ export default function Partners() {
         relative
         scroll-mt-24
         overflow-hidden
-        bg-[#10263D]
+        bg-[#E0F2FE]
         py-12
         sm:py-14
         lg:py-16
@@ -74,7 +74,7 @@ export default function Partners() {
               py-2
               text-[9px]
               font-black
-              text-orange-300
+              text-orange-700
               sm:text-[10px]
             "
                     >
@@ -82,18 +82,18 @@ export default function Partners() {
                         مشتریان و همراهان کاردو
                     </span>
 
-                    <h2 className="mt-4 text-[26px] font-black text-white sm:text-[34px] lg:text-[40px]">
+                    <h2 className="mt-4 text-[26px] font-black text-[#17324A] sm:text-[34px] lg:text-[40px]">
                         مشتریان ما
                     </h2>
 
-                    <p className="mx-auto mt-2 max-w-2xl text-[10px] leading-6 text-slate-400 sm:text-xs sm:leading-7">
+                    <p className="mx-auto mt-2 max-w-2xl text-[10px] leading-6 text-[#55748D] sm:text-xs sm:leading-7">
                         افتخار همکاری با مجموعه‌های صنعتی، سازمانی و ملی در مسیر آموزش تخصصی.
                     </p>
                 </div>
 
                 <div className="relative mt-8 overflow-hidden sm:mt-10">
-                    <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-12 bg-gradient-to-l from-[#10263D] to-transparent sm:w-24" />
-                    <div className="pointer-events-none absolute inset-y-0 left-0 z-20 w-12 bg-gradient-to-r from-[#10263D] to-transparent sm:w-24" />
+                    <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-12 bg-gradient-to-l from-[#E0F2FE] to-transparent sm:w-24" />
+                    <div className="pointer-events-none absolute inset-y-0 left-0 z-20 w-12 bg-gradient-to-r from-[#E0F2FE] to-transparent sm:w-24" />
 
                     <motion.div
                         className="flex w-max gap-3 px-3 sm:gap-4 sm:px-4"
@@ -116,8 +116,8 @@ export default function Partners() {
                   gap-3
                   rounded-[20px]
                   border
-                  border-white/[0.07]
-                  bg-white/[0.035]
+                  border-sky-200
+                  bg-white/85
                   px-4
                   backdrop-blur-xl
                   sm:h-[120px]
@@ -136,7 +136,7 @@ export default function Partners() {
                                     />
                                 </div>
 
-                                <p className="line-clamp-3 text-right text-[9px] font-black leading-5 text-white/80 sm:text-[10px] sm:leading-6">
+                                <p className="line-clamp-3 text-right text-[9px] font-black leading-5 text-[#244864] sm:text-[10px] sm:leading-6">
                                     {partner.name}
                                 </p>
                             </div>

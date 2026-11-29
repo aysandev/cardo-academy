@@ -82,9 +82,9 @@ export default function WhyKardo() {
         w-full
         overflow-hidden
         bg-gradient-to-b
-        from-[#0B2942]
-        via-[#0A243A]
-        to-[#061B2D]
+        from-[#E0F2FE]
+        via-[#F0F9FF]
+        to-[#E8F5FF]
         px-4
         py-14
 
@@ -140,13 +140,13 @@ export default function WhyKardo() {
               gap-2
               rounded-full
               border
-              border-orange-300/30
-              bg-orange-400/[0.06]
+              border-orange-300/40
+              bg-orange-50
               px-4
               py-2
               text-[11px]
               font-black
-              text-orange-300
+              text-orange-700
 
               sm:text-xs
             "
@@ -163,7 +163,7 @@ export default function WhyKardo() {
               text-[34px]
               font-black
               leading-tight
-              text-white
+              text-[#12304A]
 
               sm:text-4xl
 
@@ -182,7 +182,7 @@ export default function WhyKardo() {
               text-[13px]
               font-medium
               leading-7
-              text-slate-300
+              text-[#49647D]
 
               sm:text-sm
 
@@ -252,18 +252,18 @@ function InstructorCard({
         rounded-[22px]
 
         border
-        border-white/[0.10]
+        border-[#CBDDEA]
 
-        bg-[#0B2B45]
+        bg-white
 
-        shadow-[0_14px_36px_rgba(0,0,0,0.18)]
+        shadow-[0_14px_36px_rgba(27,72,111,0.09)]
 
         transition-all
         duration-500
 
         hover:-translate-y-1.5
         hover:border-orange-300/30
-        hover:shadow-[0_24px_60px_rgba(0,0,0,0.28)]
+        hover:shadow-[0_24px_60px_rgba(27,72,111,0.16)]
 
         lg:rounded-[25px]
       "
@@ -525,7 +525,7 @@ function InstructorCard({
             text-[20px]
             font-black
             leading-[1.6]
-            text-white
+            text-[#12304A]
 
             sm:text-[22px]
 
@@ -546,7 +546,7 @@ function InstructorCard({
             font-bold
             leading-6
 
-            text-orange-200
+            text-[#D96017]
 
             sm:text-[13px]
           "
@@ -567,9 +567,9 @@ function InstructorCard({
             rounded-full
 
             border
-            border-white/[0.09]
+            border-[#DCEAF5]
 
-            bg-white/[0.045]
+            bg-[#F0F8FF]
 
             px-3
             py-1.5
@@ -577,7 +577,7 @@ function InstructorCard({
             text-[11px]
             font-bold
 
-            text-slate-200
+            text-[#405F7A]
 
             sm:text-xs
           "
@@ -597,7 +597,7 @@ function InstructorCard({
             text-[12px]
             leading-7
 
-            text-slate-300
+            text-[#526C83]
 
             sm:text-[13px]
 

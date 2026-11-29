@@ -123,7 +123,7 @@ export default function Courses() {
             className="
         relative
         overflow-hidden
-        bg-[#071B2F]
+        bg-[#EAF6FF]
         px-3
         py-8
 
@@ -197,7 +197,7 @@ export default function Courses() {
               text-[24px]
               font-black
               leading-[1.5]
-              text-white
+              text-[#12304A]
 
               sm:text-[30px]
 
@@ -385,18 +385,18 @@ export default function Courses() {
                 overflow-hidden
                 rounded-[24px]
                 border
-                border-white/[0.08]
+                border-sky-200
                 bg-gradient-to-br
-                from-[#143650]
-                via-[#102B43]
-                to-[#0B2439]
+                from-[#FFFFFF]
+                via-[#F1FAFF]
+                to-[#E5F4FF]
                 p-3
                 shadow-[0_16px_45px_rgba(0,0,0,0.12)]
                 transition
                 duration-300
 
                 hover:-translate-y-0.5
-                hover:border-white/[0.15]
+                hover:border-sky-400
                 hover:shadow-[0_22px_58px_rgba(0,0,0,0.18)]
 
                 sm:p-4
@@ -498,7 +498,7 @@ export default function Courses() {
                       text-[22px]
                       font-black
                       leading-8
-                      text-white
+                      text-[#17324A]
 
                       sm:text-[25px]
 
@@ -514,7 +514,7 @@ export default function Courses() {
                       max-w-2xl
                       text-[10px]
                       leading-6
-                      text-slate-400
+                      text-[#55748D]
 
                       sm:text-[11px]
                       sm:leading-7
@@ -539,7 +539,7 @@ export default function Courses() {
                                         className="
                       text-[10px]
                       font-black
-                      text-white
+                      text-[#23618B]
 
                       sm:text-[11px]
                     "
@@ -557,8 +557,8 @@ export default function Courses() {
                       justify-center
                       rounded-full
                       border
-                      border-white/[0.09]
-                      bg-white/[0.045]
+                      border-sky-200
+                      bg-white/80
                       text-sm
                       text-white
                       transition

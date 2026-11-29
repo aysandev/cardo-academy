@@ -183,8 +183,8 @@ export default function Hero() {
 
     const Slogan = () => (
         <div className="relative">
-            <p className="text-right text-[23px] font-black leading-[1.8] tracking-[-0.03em] text-white min-[390px]:text-[26px] sm:text-[32px] lg:text-[34px] xl:text-[38px]">
-                <span className="bg-gradient-to-l from-white via-orange-100 to-orange-300 bg-clip-text text-transparent drop-shadow-[0_0_18px_rgba(251,146,60,0.26)]">
+            <p className="text-right text-[23px] font-black leading-[1.8] tracking-[-0.03em] text-[#17324A] min-[390px]:text-[26px] sm:text-[32px] lg:text-[34px] xl:text-[38px]">
+                <span className="bg-gradient-to-l from-[#183A58] via-[#215B85] to-[#EF7B24] bg-clip-text text-transparent drop-shadow-[0_0_18px_rgba(251,146,60,0.26)]">
                     {typedSlogan}
                 </span>
                 <span
@@ -199,7 +199,7 @@ export default function Hero() {
 
     const Slider = () => (
         <div
-            className="relative overflow-hidden rounded-[24px] border border-cyan-300/20 bg-[#0B2239] shadow-[0_24px_70px_rgba(0,0,0,0.28)] sm:rounded-[30px]"
+            className="relative overflow-hidden rounded-[24px] border border-sky-200 bg-white shadow-[0_24px_70px_rgba(0,0,0,0.28)] sm:rounded-[30px]"
             onMouseEnter={() => setPaused(true)}
             onMouseLeave={() => setPaused(false)}
             onTouchStart={handleTouchStart}
@@ -280,17 +280,17 @@ export default function Hero() {
     );
 
     return (
-        <section dir="rtl" className="relative overflow-hidden bg-[#06192E] px-3 py-4 sm:px-5 sm:py-6 lg:px-8 lg:py-8">
+        <section dir="rtl" className="relative overflow-hidden bg-[#E0F2FE] px-3 py-4 sm:px-5 sm:py-6 lg:px-8 lg:py-8">
             <div className="pointer-events-none absolute -right-40 top-0 h-[420px] w-[420px] rounded-full bg-cyan-400/[0.06] blur-[145px]" />
             <div className="pointer-events-none absolute -bottom-40 -left-40 h-[420px] w-[420px] rounded-full bg-orange-400/[0.08] blur-[145px]" />
 
-            <div className="relative mx-auto max-w-[1820px] overflow-hidden rounded-[28px] border border-cyan-300/15 bg-[linear-gradient(135deg,#092D51_0%,#082944_42%,#0A2137_100%)] shadow-[0_28px_90px_rgba(0,0,0,0.25)] sm:rounded-[34px] lg:rounded-[44px]">
+            <div className="relative mx-auto max-w-[1820px] overflow-hidden rounded-[28px] border border-sky-200 bg-[linear-gradient(135deg,#F0F9FF_0%,#DDF2FF_52%,#E7F6FF_100%)] shadow-[0_24px_65px_rgba(40,102,150,0.13)] sm:rounded-[34px] lg:rounded-[44px]">
 
                 {/* MOBILE + TABLET: exact requested order */}
                 <div className="lg:hidden p-4 sm:p-6">
                     {/* 1. BOTH IMPORTANT MESSAGES FIRST */}
                     <div className="text-right">
-                        <h1 className="text-[31px] font-black leading-[1.45] tracking-[-0.04em] text-white min-[390px]:text-[35px] sm:text-[44px]">
+                        <h1 className="text-[31px] font-black leading-[1.45] tracking-[-0.04em] text-[#122D49] min-[390px]:text-[35px] sm:text-[44px]">
                             آکادمی تخصصی
                             <span className="mt-1 block bg-gradient-to-l from-[#FFB458] via-[#FF982D] to-[#FF7D14] bg-clip-text text-transparent">
                                 آتش‌نشانی و HSE
@@ -309,13 +309,13 @@ export default function Hero() {
                                 key={item.id}
                                 href={item.href}
                                 className={`flex min-h-[68px] items-center justify-between rounded-[20px] border px-4 py-3 text-right ${item.accent === "cyan"
-                                    ? "border-cyan-400/45 bg-cyan-400/[0.05]"
+                                    ? "border-sky-300 bg-white/80"
                                     : item.accent === "orange"
-                                        ? "border-orange-400/45 bg-orange-400/[0.05]"
-                                        : "border-blue-400/45 bg-blue-400/[0.05]"
+                                        ? "border-orange-300 bg-white/85"
+                                        : "border-sky-300 bg-white/80"
                                     }`}
                             >
-                                <span className="text-[13px] font-black text-white sm:text-[14px]">
+                                <span className="text-[13px] font-black text-[#17324A] sm:text-[14px]">
                                     {item.title}
                                 </span>
                                 <span
@@ -341,7 +341,7 @@ export default function Hero() {
                 {/* DESKTOP */}
                 <div className="hidden grid-cols-[1.02fr_.98fr] gap-8 p-10 lg:grid xl:p-14">
                     <div className="flex flex-col justify-center text-right">
-                        <h1 className="text-[58px] font-black leading-[1.25] tracking-[-0.04em] text-white xl:text-[68px]">
+                        <h1 className="text-[58px] font-black leading-[1.25] tracking-[-0.04em] text-[#122D49] xl:text-[68px]">
                             آکادمی تخصصی
                             <span className="mt-1 block bg-gradient-to-l from-[#FFB458] via-[#FF982D] to-[#FF7D14] bg-clip-text text-transparent">
                                 آتش‌نشانی و HSE
@@ -358,16 +358,16 @@ export default function Hero() {
                                     key={item.id}
                                     href={item.href}
                                     className={`flex min-h-[120px] flex-col items-center justify-center rounded-[24px] border px-4 text-center transition hover:-translate-y-1 ${item.accent === "cyan"
-                                        ? "border-cyan-400/45 bg-cyan-400/[0.05]"
+                                        ? "border-sky-300 bg-white/80"
                                         : item.accent === "orange"
-                                            ? "border-orange-400/45 bg-orange-400/[0.05]"
-                                            : "border-blue-400/45 bg-blue-400/[0.05]"
+                                            ? "border-orange-300 bg-white/85"
+                                            : "border-sky-300 bg-white/80"
                                         }`}
                                 >
-                                    <span className="text-[15px] font-black text-white xl:text-base">
+                                    <span className="text-[15px] font-black text-[#17324A] xl:text-base">
                                         {item.title}
                                     </span>
-                                    <span className="mt-4 text-xl text-white">←</span>
+                                    <span className="mt-4 text-xl text-[#23618B]">←</span>
                                 </Link>
                             ))}
                         </div>
