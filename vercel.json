@@ -1,0 +1,8 @@
+{
+    "rewrites": [
+        {
+            "source": "/api/:path*",
+            "destination": "https://cardo.safetycalendar.ir/api/:path*"
+        }
+    ]
+}
